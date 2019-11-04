@@ -57,8 +57,10 @@ OUTPUT:
 
 
 5) Use Groupby Query based on treatment.
+![](https://cdn.discordapp.com/attachments/623293780837138433/641050159475720195/unknown.png)
 
-
+OUTPUT:
+![](https://cdn.discordapp.com/attachments/623293780837138433/641049948460417029/unknown.png)
 
 
 
@@ -66,10 +68,10 @@ OUTPUT:
 ##
 
 1. Apply the basic queries related to Joins and aggregate functions (at least 2) 
+![](https://cdn.discordapp.com/attachments/623293780837138433/641053873926045706/unknown.png)
 
-
-
-2. Write a query to fetch 13th Row in the dataset.  
+Output
+![](https://cdn.discordapp.com/attachments/623293780837138433/641053588902117376/unknown.png)
 
 
 
@@ -77,5 +79,8 @@ OUTPUT:
 ## Part 3: Bonus
 1. Write a parseLine method to split the comma-delimited row and create a Data frame. 
 
+I use pyspark to solve this problem.
+
+![](https://cdn.discordapp.com/attachments/623293780837138433/641056229770133537/unknown.png)
 
 
